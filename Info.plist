@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.aliscie.tracking-center</string>
+    <key>CFBundleName</key>
+    <string>Activity Dashboard</string>
+    <key>CFBundleDisplayName</key>
+    <string>Activity Dashboard</string>
+    <key>CFBundleExecutable</key>
+    <string>TrackingCenter</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <!-- Menu-bar only: no Dock icon, no app menu. -->
+    <key>LSUIElement</key>
+    <true/>
+    <!-- The internet check reads Apple's own small test page, which a sign-in page of a hotel Wi-Fi can only be told apart from over plain http. -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSExceptionDomains</key>
+        <dict>
+            <key>captive.apple.com</key>
+            <dict>
+                <key>NSExceptionAllowsInsecureHTTPLoads</key>
+                <true/>
+            </dict>
+        </dict>
+    </dict>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>Activity Dashboard lists the HTML pages on your Desktop.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Activity Dashboard opens your HTML pages in one Chrome tab each.</string>
+</dict>
+</plist>

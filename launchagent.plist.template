@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- The Tracking Center: ONE menu-bar item for the status pages, the agents and the model usage.
+         NOT installed. README.md has the commands that put it in place of com.aliscie.menubar-trackers. -->
+    <key>Label</key>
+    <string>com.aliscie.tracking-center</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>__DIR__/TrackingCenter.app/Contents/MacOS/TrackingCenter</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <!-- Back after a crash or a kill; "Quit" in its popover exits with 0 and stays off until the next login. -->
+    <key>KeepAlive</key>
+    <dict>
+        <key>SuccessfulExit</key>
+        <false/>
+    </dict>
+    <key>ProcessType</key>
+    <string>Interactive</string>
+    <key>LimitLoadToSessionType</key>
+    <string>Aqua</string>
+    <key>StandardOutPath</key>
+    <string>__HOME__/Library/Logs/tracking-center.log</string>
+    <key>StandardErrorPath</key>
+    <string>__HOME__/Library/Logs/tracking-center.log</string>
+</dict>
+</plist>
